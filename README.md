@@ -1,5 +1,7 @@
 # Weather market research
 
+**Project dates:** April to September 2026. Published here on 2 December 2026 as a single cleaned snapshot, so the commit history does not show the working period.
+
 Research code from an experiment in pricing daily temperature prediction markets, and from the audit I then ran on my own backtests. The short version: the backtests looked good, the audit found they were leaking information from the future, and the methods here are what I built to test results properly.
 
 This repository holds the model, the validation methods and the audit write-ups. It does not include the market or weather data, so the validation scripts are here to be read, not run.
