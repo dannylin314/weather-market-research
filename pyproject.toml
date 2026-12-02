@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "weather-market-research"
+version = "0.1.0"
+description = "A forecasting experiment on daily temperature prediction markets and an audit of its own backtests"
+requires-python = ">=3.11"
+# The package under src/ uses only the standard library.
+dependencies = []
+
+[project.optional-dependencies]
+# validation/fit_ngr.py needs numpy + scipy; the other validation scripts are stdlib-only.
+validation = ["numpy", "scipy"]
+dev = ["pytest>=8.0"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/weather_trader"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
